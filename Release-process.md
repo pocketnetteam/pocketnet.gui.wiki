@@ -1,3 +1,7 @@
+***
+###### Version: ` 0.1 ` (20 may 2022)
+***
+
 ## Branches
 
 - `master` — Our main branch. There are accumulated latest and tested functionality.
