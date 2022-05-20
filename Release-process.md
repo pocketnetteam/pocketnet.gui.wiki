@@ -16,10 +16,10 @@
 6. When all issues are fixed, **pull request is re-deployed** in `release` for checks.
 7. If all issues are resolved, the **pull request is accepted** in `master` branch.
 
-## Pull request acceptance stages
+## How to accept pull request
 1. Determine what type of contribution is received and mark the pull request with correct tags. If the title is difficult to understand, fix it.
 2. Look where is the pull request targeted. It must be `master`.
 3. If developer need to contact with contributor to resolve some issues, bugs or provide some explications or descriptions related to the pull request, it is better to do it in the comments. In this case, all communications are registered and if something happens, another developer can proceed the merge of the pull request without any problems.
 4. Make sure that contributor synchronized the pull request with the latest work made on the target branch. This work must be done by the contributor. In rare cases, it can be done by the assignee developer.
-5. Before merging in `master`, pull request functionality must be checked by testers team. Clone pull request in branch and squash it in corresponding `release` branch. Name the commit as `Deployed #100 for testing`.
+5. Before merging in `master`, pull request functionality must be checked by testers team. Clone pull request in branch and squash it in corresponding `release` branch. Name the commit as `Deployed #100 for testing` where `#100` is ID of pull request.
 6. After testers are confirmed that no issues are found, squash-merge the pull request into `master`. Name the squash with an easy-to-understand title. Don't forget to mention pull-request ID for reference. Keep the source branch about 1 month, to keep the history line. After this period, the source branch can be purged.
