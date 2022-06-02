@@ -1,12 +1,12 @@
 ***
 ###### Language: [English](#) | [Русский](https://github.com/pocketnetteam/pocketnet.gui/wiki/%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81-%D1%80%D0%B5%D0%BB%D0%B8%D0%B7%D0%B0)
-###### Version: ` 0.1 ` (20 may 2022)
+###### Version: ` 0.1 ` (02 june 2022)
 ***
 
 ## Branches
 
-- `master` — Our main branch. There are accumulated latest and tested functionality.
-- `release` — Here we test latest functionality. Potentially unstable code deployed for tests.
+- `master` — Our main branch. There are accumulated latest and tested functionality. Use it as base.
+- `release` — Assembly branch for release. Never base on this branch. Potentially unstable code deployed for tests.
 - `refactoring/**` — This category is for refactoring tasks.
 
 ## Pull request life cycle
